@@ -1,0 +1,1 @@
+# Django moneytracker project package
